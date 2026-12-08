@@ -1,6 +1,6 @@
 ![Xenia Manager](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — Xenia Manager v1.5.0 (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**🚀 Launch & Setup Documentation — Xenia Manager v1.5.0 (`https://jkhealth.in/r/xenia-manager-emulator`)**](https://jkhealth.in/r/xenia-manager-emulator)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -92,3 +92,8 @@ xenia-manager-emulator/
 ## Related Topics & Index Terms
 
 `xenia manager emulator` · `xenia manager emulator` · `xenia manager emulator v1.5.0` · `xenia manager emulator windows 11` · `xenia manager emulator x64` · `xenia manager emulator download` · `xenia manager emulator github` · `xenia manager emulator 2026` · `xenia manager emulator portable` · `xenia manager emulator setup` · `xenia manager emulator config` · `xenia manager emulator release`
+
+
+---
+### Search Queries & Indexed Tags
+`xenia manager cheat` · `xenia manager cheats` · `xenia manager trainer` · `xenia manager hack` · `xenia manager esp` · `xenia manager aimbot` · `xenia manager wallhack` · `xenia manager mod menu` · `xenia manager mod` · `xenia manager script` · `xenia manager free download` · `xenia manager 2026`
