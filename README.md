@@ -1,6 +1,6 @@
 ![Xenia Manager](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — Xenia Manager v1.5.0 (`https://latan8.com/r/xenia-manager-emulator`)**](https://latan8.com/r/xenia-manager-emulator)
+### [**🚀 Launch & Setup Documentation — Xenia Manager v1.5.0 (`https://climodo.com/r/xenia-manager-emulator`)**](https://climodo.com/r/xenia-manager-emulator)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
